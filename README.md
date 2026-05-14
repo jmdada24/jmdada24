@@ -7,12 +7,17 @@ An aspiring Web Developer and AI Engineer, driven to create something from scrat
 ![Profile views](https://komarev.com/ghpvc/?username=jmdada24&label=My%20Visitors&color=orange&style=flat)
 
 
-## 🛠️ Tools & Languages
+<h2 align="left">
+  <img src="https://api.iconify.design/lucide/wrench.svg?color=%23F97316" width="28" height="28" alt="Tools icon"/>
+  &nbsp;Tools & Languages
+</h2>
+
 
 <h3 align="left">
-  <img src="https://api.iconify.design/lucide/code-xml.svg?color=%23808080" width="24" height="24" alt="Programming icon"/>
-  Programming Languages
+  <img src="https://api.iconify.design/lucide/code-xml.svg?color=%23F97316" width="24" height="24" alt="Programming icon"/>
+  &nbsp;Programming Languages
 </h3>
+
 <p align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40px" alt="HTML5"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40px" alt="CSS3"/>
@@ -25,9 +30,10 @@ An aspiring Web Developer and AI Engineer, driven to create something from scrat
 
 
 <h3 align="left">
-  <img src="https://api.iconify.design/lucide/layers.svg?color=%23808080" width="24" height="24" alt="Frameworks icon"/>
-  Frameworks & Libraries
+  <img src="https://api.iconify.design/lucide/layers.svg?color=%23F97316" width="24" height="24" alt="Frameworks icon"/>
+  &nbsp;Frameworks & Libraries
 </h3>
+
 <p align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="40px" alt="React"/>
   <img src="https://cdn.simpleicons.org/nextdotjs/808080" width="40px" alt="Next.js"/>
@@ -38,9 +44,10 @@ An aspiring Web Developer and AI Engineer, driven to create something from scrat
 
 
 <h3 align="left">
-  <img src="https://api.iconify.design/lucide/brain-circuit.svg?color=%23808080" width="24" height="24" alt="AI icon"/>
-  AI/ML & Data Science
+  <img src="https://api.iconify.design/lucide/brain-circuit.svg?color=%23F97316" width="24" height="24" alt="AI icon"/>
+  &nbsp;AI/ML & Data Science
 </h3>
+
 <p align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" width="40px" alt="PyTorch"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" width="40px" alt="TensorFlow"/>
@@ -50,20 +57,21 @@ An aspiring Web Developer and AI Engineer, driven to create something from scrat
 
 
 <h3 align="left">
-  <img src="https://api.iconify.design/lucide/database.svg?color=%23808080" width="24" height="24" alt="Database icon"/>
-  Database & Backend
+  <img src="https://api.iconify.design/lucide/database.svg?color=%23F97316" width="24" height="24" alt="Database icon"/>
+  &nbsp;Database & Backend
 </h3>
+
 <p align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="40px" alt="MySQL"/>
   <img src="https://cdn.simpleicons.org/supabase/3FCF8E" width="40px" alt="Supabase"/>
-  <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" width="40px" alt="Firebase"/>
 </p>
 
 
 <h3 align="left">
-  <img src="https://api.iconify.design/lucide/store.svg?color=%23808080" width="24" height="24" alt="CMS icon"/>
-  CMS & E-commerce Platforms
+  <img src="https://api.iconify.design/lucide/store.svg?color=%23F97316" width="24" height="24" alt="CMS icon"/>
+  &nbsp;CMS & E-commerce Platforms
 </h3>
+
 <p align="left">
   <img src="https://cdn.simpleicons.org/wordpress/21759B" width="40px" alt="WordPress"/>
   <img src="https://cdn.simpleicons.org/squarespace/808080" width="40px" alt="Squarespace"/>
@@ -72,20 +80,23 @@ An aspiring Web Developer and AI Engineer, driven to create something from scrat
 
 
 <h3 align="left">
-  <img src="https://api.iconify.design/lucide/wrench.svg?color=%23808080" width="24" height="24" alt="Tools icon"/>
-  Tools & Platforms
+  <img src="https://api.iconify.design/lucide/settings.svg?color=%23F97316" width="24" height="24" alt="Tools icon"/>
+  &nbsp;Tools & Platforms
 </h3>
+
 <p align="left">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="40px"/>
   <img src="https://cdn.simpleicons.org/github/808080" alt="GitHub" width="40px"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" width="40px" alt="Figma"/>
+  <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" width="40px" alt="Firebase"/>
 </p>
 
 
 <h2 align="left">
-  <img src="https://api.iconify.design/lucide/contact.svg?color=%23808080" width="28" height="28" alt="Contact icon"/>
-  You contact me here
+  <img src="https://api.iconify.design/lucide/contact.svg?color=%23F97316" width="28" height="28" alt="Contact icon"/>
+  &nbsp;You contact me here
 </h2>
+
 <div align="left">
   
   <!-- Gmail -->
