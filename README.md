@@ -1,117 +1,59 @@
-# Hi everyone! I'm John Mhel Dalumpines 👋
+# Hi, I'm John Mhel Dalumpines.
 
-**`Computer Scientist`**
+**Computer Science | Software Development | Artificial Intelligence**
 
-An aspiring Web Developer and AI Engineer, driven to create something from scratch that could change the world.
+I build web applications and explore artificial intelligence, with an interest in creating practical, reliable, and meaningful software.
 
-![Profile views](https://komarev.com/ghpvc/?username=jmdada24&label=My%20Visitors&color=orange&style=flat)
+![Profile Views](https://komarev.com/ghpvc/?username=jmdada24&label=Profile%20Views&color=F97316&style=flat)
 
+## Tech Stack
 
-<h2 align="left">
-  <img src="https://api.iconify.design/lucide/wrench.svg?color=%23F97316" width="28" height="28" alt="Tools icon"/>
-  &nbsp;Tools & Languages
-</h2>
+**Languages & Web Fundamentals**
 
-
-<h3 align="left">
-  <img src="https://api.iconify.design/lucide/code-xml.svg?color=%23F97316" width="24" height="24" alt="Programming icon"/>
-  &nbsp;Programming Languages
-</h3>
-
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40px" alt="HTML5"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40px" alt="CSS3"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40px" alt="JavaScript"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40px" alt="Python"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="40px" alt="Java"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" width="40px" alt="PHP"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" width="40px" alt="Dart"/>
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,java,php,dart" alt="Languages" />
 </p>
 
+**Frameworks & Libraries**
 
-<h3 align="left">
-  <img src="https://api.iconify.design/lucide/layers.svg?color=%23F97316" width="24" height="24" alt="Frameworks icon"/>
-  &nbsp;Frameworks & Libraries
-</h3>
-
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="40px" alt="React"/>
-  <img src="https://cdn.simpleicons.org/nextdotjs/808080" width="40px" alt="Next.js"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" width="40px" alt="Laravel"/>
-  <img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" height="30" alt="Tailwind CSS"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" width="40px" alt="Flutter"/>
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,vue,laravel,tailwind,flutter" alt="Frameworks" />
 </p>
 
+**AI & Machine Learning**
 
-<h3 align="left">
-  <img src="https://api.iconify.design/lucide/brain-circuit.svg?color=%23F97316" width="24" height="24" alt="AI icon"/>
-  &nbsp;AI/ML & Data Science
-</h3>
-
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" width="40px" alt="PyTorch"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" width="40px" alt="TensorFlow"/>
-  <img src="https://cdn.simpleicons.org/googlecolab/F9AB00" width="40px" alt="Google Colab"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" width="40px" alt="Jupyter Notebook"/>
+<p>
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow" alt="AI Frameworks" />
+  <img src="https://cdn.simpleicons.org/googlecolab/F9AB00" width="42" height="48" alt="Google Colab" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" width="42" height="48" alt="Jupyter" />
 </p>
 
+**Databases & Backend Services**
 
-<h3 align="left">
-  <img src="https://api.iconify.design/lucide/database.svg?color=%23F97316" width="24" height="24" alt="Database icon"/>
-  &nbsp;Database & Backend
-</h3>
-
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="40px" alt="MySQL"/>
-  <img src="https://cdn.simpleicons.org/supabase/3FCF8E" width="40px" alt="Supabase"/>
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,supabase,firebase" alt="Databases" />
 </p>
 
+**Development & Design Tools**
 
-<h3 align="left">
-  <img src="https://api.iconify.design/lucide/store.svg?color=%23F97316" width="24" height="24" alt="CMS icon"/>
-  &nbsp;CMS & E-commerce Platforms
-</h3>
-
-<p align="left">
-  <img src="https://cdn.simpleicons.org/wordpress/21759B" width="40px" alt="WordPress"/>
-  <img src="https://cdn.simpleicons.org/squarespace/808080" width="40px" alt="Squarespace"/>
-  <img src="https://cdn.simpleicons.org/shopify/7AB55C" width="40px" alt="Shopify"/>
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,figma" alt="Development Tools" />
 </p>
 
+**CMS & E-commerce**
 
-<h3 align="left">
-  <img src="https://api.iconify.design/lucide/settings.svg?color=%23F97316" width="24" height="24" alt="Tools icon"/>
-  &nbsp;Tools & Platforms
-</h3>
-
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="40px"/>
-  <img src="https://cdn.simpleicons.org/github/808080" alt="GitHub" width="40px"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" width="40px" alt="Figma"/>
-  <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" width="40px" alt="Firebase"/>
+<p>
+  <img src="https://skillicons.dev/icons?i=wordpress" alt="WordPress" />
+  <img src="https://cdn.simpleicons.org/shopify/7AB55C" width="42" height="48" alt="Shopify" />
+  <img src="https://cdn.simpleicons.org/squarespace/808080" width="42" height="48" alt="Squarespace" />
 </p>
 
+## Connect with me
 
-<h2 align="left">
-  <img src="https://api.iconify.design/lucide/contact.svg?color=%23F97316" width="28" height="28" alt="Contact icon"/>
-  &nbsp;You contact me here
-</h2>
+[![Email](https://img.shields.io/badge/Email-18181B?style=flat-square&logo=gmail&logoColor=F97316)](mailto:jmdalumpines24@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-18181B?style=flat-square&logo=linkedin&logoColor=F97316)](https://www.linkedin.com/in/john-mhel-dalumpines-3853412a5/)
+[![Facebook](https://img.shields.io/badge/Facebook-18181B?style=flat-square&logo=facebook&logoColor=F97316)](https://web.facebook.com/jm.jayem.75)
 
-<div align="left">
-  
-  <!-- Gmail -->
-  <a href="https://mail.google.com/mail/?view=cm&to=jmdalumpines24@gmail.com" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/google/google-original.svg" height="35" alt="Gmail logo"/>
-  </a>
-
-  <!-- LinkedIn -->
-  <a href="https://www.linkedin.com/in/john-mhel-dalumpines-3853412a5/" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" height="35" alt="LinkedIn logo"/>
-  </a>
-
-  <!-- Facebook -->
-  <a href="https://web.facebook.com/jm.jayem.75" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/facebook/facebook-original.svg" height="35" alt="Facebook logo"/>
-  </a>
-  
-</div>
+<p align="right">
+  <img align="right" src="./assets/catwalkx4.gif" width="72" alt="Walking pixel cat" />
+</p>
