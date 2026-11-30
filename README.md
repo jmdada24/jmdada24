@@ -54,6 +54,6 @@ I build web applications and explore artificial intelligence, with an interest i
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-18181B?style=flat-square&logo=linkedin&logoColor=F97316)](https://www.linkedin.com/in/john-mhel-dalumpines-3853412a5/)
 [![Facebook](https://img.shields.io/badge/Facebook-18181B?style=flat-square&logo=facebook&logoColor=F97316)](https://web.facebook.com/jm.jayem.75)
 
-<p align="right">
-  <img align="right" src="./assets/catwalkx4.gif" width="72" alt="Walking pixel cat" />
+<p align="center">
+  <img src="./assets/cat-walking-nature.gif" width="100%" alt="Pixel cat walking through nature" />
 </p>
